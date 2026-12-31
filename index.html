@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataMetro</title>
+<meta name="description" content="Learn data engineering from zero to professional: SQL, Python, Spark, streaming, AWS, Azure, Google Cloud, on-premises, orchestration and system design.">
+<link rel="stylesheet" href="site/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="DataMetro, map"><svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><path d="M4 10h22" stroke="currentColor" stroke-width="4"/><circle cx="5" cy="10" r="4" fill="var(--bg)" stroke="currentColor" stroke-width="3"/><circle cx="25" cy="10" r="4" fill="var(--bg)" stroke="currentColor" stroke-width="3"/></svg><span>DataMetro</span></a>
+  <nav><a href="#/">Map</a><a href="#/review">Review <b id="due"></b></a><button id="find">Search <kbd>/</kbd></button><button id="theme" aria-label="Switch light or dark">Theme</button></nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<dialog id="search"><input type="search" placeholder="Search lessons, tools, topics" aria-label="Search lessons"><ul></ul></dialog>
+<script>window.DEA={tracks:{},add(id,d){this.tracks[id]=d}};try{document.documentElement.dataset.theme=localStorage.getItem('dea-theme')||''}catch(e){}</script>
+<script src="site/data/index.js"></script>
+<script src="site/sims.js"></script>
+<script src="site/app.js"></script>
+</body>
+</html>
